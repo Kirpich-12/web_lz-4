@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Погода сейчас</h1>
+    <div class="main">
+      <!-- Левая колонка с кнопками городов -->
+      <div class="sidebar">
+        <h3>Выберите город</h3>
+        <div class="cities">
+          <button data-lat="53.9" data-lon="27.5667" data-name="Минск">Минск</button>
+          <button data-lat="55.7558" data-lon="37.6173" data-name="Москва">Москва</button>
+          <button data-lat="48.8566" data-lon="2.3522" data-name="Париж">Париж</button>
+          <button data-lat="40.7128" data-lon="-74.0060" data-name="Нью-Йорк">Нью-Йорк</button>
+          <button data-lat="35.6895" data-lon="139.6917" data-name="Токио">Токио</button>
+          <button data-lat="51.5074" data-lon="-0.1278" data-name="Лондон">Лондон</button>
+          <button data-lat="41.9028" data-lon="12.4964" data-name="Рим">Рим</button>
+          <button data-lat="52.52" data-lon="13.405" data-name="Берлин">Берлин</button>
+          <button data-lat="59.9343" data-lon="30.3351" data-name="Санкт-Петербург">СПБ</button>
+          <button data-lat="34.0522" data-lon="-118.2437" data-name="Лос-Анджелес">Лос-Анджелес</button>
+          <button data-lat="59.20" data-lon="18.04" data-name="Стокгольм">Стокгольм</button>
+          <button data-lat="-56" data-lon="5" data-name="Эдинбург семи морей">Эдинбург семи морей</button>
+          <button data-lat="10" data-lon="140" data-name="Фес">Фес</button>
+        </div>
+      </div>
+
+      <!-- Правая колонка с погодой -->
+      <div class="weather-panel">
+        <!-- Ввод координат вручную -->
+        <div class="coords">
+          <input type="text" id="lat" placeholder="Широта">
+          <input type="text" id="lon" placeholder="Долгота">
+          <button id="getWeather">Показать погоду</button>
+        </div>
+
+        <!-- Блок вывода погоды -->
+        <div id="weather" class="weather hidden">
+          <h2 id="city"></h2>
+          <div class="icon-wrapper">
+            <img id="icon" alt="Иконка погоды">
+          </div>
+          <p id="temp"></p>
+          <p id="desc"></p>
+        </div>
+
+        <p id="error" class="error"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
