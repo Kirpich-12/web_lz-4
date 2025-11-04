@@ -10,7 +10,6 @@
   <div class="container">
     <h1>Погода сейчас</h1>
     <div class="main">
-      <!-- Левая колонка с кнопками городов -->
       <div class="sidebar">
         <h3>Выберите город</h3>
         <div class="cities">
@@ -30,16 +29,13 @@
         </div>
       </div>
 
-      <!-- Правая колонка с погодой -->
       <div class="weather-panel">
-        <!-- Ввод координат вручную -->
         <div class="coords">
           <input type="text" id="lat" placeholder="Широта">
           <input type="text" id="lon" placeholder="Долгота">
           <button id="getWeather">Показать погоду</button>
         </div>
 
-        <!-- Блок вывода погоды -->
         <div id="weather" class="weather hidden">
           <h2 id="city"></h2>
           <div class="icon-wrapper">
